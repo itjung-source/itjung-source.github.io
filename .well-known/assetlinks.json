@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.itjung_source.evstation",
+    "sha256_cert_fingerprints": ["5B:B2:6A:D9:53:6A:15:E2:B8:09:D6:E7:B0:A6:76:86:D2:07:3E:A2:38:80:57:30:1D:8B:B6:DC:90:9C:26:4A"]
+  }
+}]
